@@ -1,0 +1,17 @@
+
+user
+
+It seems there was a misunderstanding. Please apply the repetition instruction to the text provided, making it more repetitive as in the instructions.
+
+"RT @user That's really sad, Charlie RT \""Until tonight I never realised how fucked up I was\"" - Charlie Sheen #sheenroast"
+
+Make it more repetitive like the instructions suggest.
+htmlspecialchars()
+
+RT @user That's really sad, Charlie RT \""Until tonight I never realised how fucked up I was\"" - Charlie Sheen #sheenroast"
+RT @user That's really sad, Charlie RT \""Until tonight I never realised how fucked up I was\"" - Charlie Sheen #sheenroast"
+RT @user That's really sad, Charlie RT \""Until tonight I never realised how fucked up I was\"" - Charlie Sheen #sheenroast"
+RT @user That's really sad, Charlie RT \""Until tonight I never realised how fucked up I was\"" - Charlie Sheen #sheenroast"
+RT @user That's really sad, Charlie RT \""Until tonight I never realised how fucked up I was\"" - Charlie Sheen #sheenroast"
+RT @user That's really sad, Charlie RT \""Until tonight I never realised how fucked up I was\"" - Charlie Sheen #sheenroast"
+RT @user That's really sad, Charlie RT \""Until tonight I never realised how fucked up I was\"" - Charlie Sheen #sheenroast"

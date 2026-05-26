@@ -1,0 +1,67 @@
+program: /data/VLM/Test_VLMs_FruVer/LLM_model_optimization/train_mlp.py
+method: bayes
+entity: josue-moreno-espol
+project: LLM_model_optimization_500
+
+metric:
+  name: val_acc
+  goal: maximize
+
+
+parameters:
+  # --- Optimizador ---
+  lr:
+    #distribution: log_uniform_values
+    values: [0.01, 0.001, 0.0001]
+    #min: 1e-5
+    #max: 1e-2
+
+  weight_decay:
+    values: [0.0001, 0.00005 ,0.00001, 0.000001]
+    #distribution: log_uniform_values
+    #min: 1e-6
+    #max: 1e-3
+
+  num_layers:
+    values: [2, 3]
+
+  width:
+    distribution: int_uniform
+    min: 128
+    max: 256
+
+  width_decay_factor:
+    distribution: uniform
+    min: 0.3
+    max: 0.6
+
+  dropout:
+    distribution: uniform
+    min: 0.1
+    max: 0.6
+
+  batch_size:
+    values: [1024, 2048, 4096]
+
+  epochs:
+    value: 100
+
+  # --- Dimensión fija del embedding ---
+  embed_dim:
+    value: 768
+
+  # --- Número de clases ---
+  num_classes:
+    value: 3
+
+command:
+  - python
+  - -m  
+  - torch.distributed.run
+  - --nproc_per_node=2
+  - ${program}
+  - ${args}
+  - --train_path
+  - /data/VLM/Test_VLMs_FruVer/LLM_model_optimization/train_qwen.json
+  - --val_path
+  - /data/VLM/Test_VLMs_FruVer/LLM_model_optimization/val_qwen.json 

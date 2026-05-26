@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+.env/
+
+# WandB
+wandb/
+
+# Modelos grandes
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.txt
+*.html
+*.json
+*.png
+*.jpg
+
+# Outputs
+outputs/
+checkpoints/
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/

@@ -1,0 +1,1701 @@
+program: /data/VLM/Test_VLMs_FruVer/LLM_model_optimization/SPSA_method/train_mlp_pca.py
+method: bayes
+entity: josue-moreno-espol
+project: LLM_model_optimization_sonar_SPSA
+
+metric:
+  name: val_acc
+  goal: maximize
+
+parameters:
+
+  a_1:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  a_2:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  a_3:
+    distribution: uniform
+    min: -1
+    max: 1
+  x_1:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_2:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_3:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_4:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_5:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_6:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_7:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_8:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_9:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_10:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_11:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_12:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_13:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_14:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_15:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_16:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_17:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_18:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_19:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_20:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_21:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_22:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_23:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_24:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_25:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_26:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_27:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_28:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_29:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_30:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_31:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_32:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_33:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_34:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_35:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_36:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_37:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_38:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_39:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_40:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_41:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_42:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_43:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_44:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_45:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_46:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_47:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_48:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_49:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_50:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_51:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_52:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_53:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_54:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_55:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_56:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_57:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_58:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_59:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_60:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_61:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_62:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_63:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_64:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_65:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_66:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_67:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_68:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_69:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_70:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_71:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_72:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_73:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_74:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_75:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_76:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_77:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_78:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_79:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_80:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_81:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_82:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_83:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_84:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_85:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_86:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_87:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_88:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_89:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_90:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_91:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_92:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_93:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_94:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_95:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_96:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_97:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_98:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_99:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_100:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_101:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_102:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_103:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_104:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_105:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_106:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_107:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_108:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_109:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_110:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_111:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_112:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_113:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_114:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_115:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_116:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_117:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_118:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_119:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_120:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_121:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_122:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_123:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_124:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_125:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_126:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_127:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_128:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_129:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_130:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_131:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_132:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_133:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_134:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_135:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_136:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_137:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_138:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_139:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_140:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_141:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_142:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_143:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_144:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_145:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_146:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_147:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_148:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_149:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_150:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_151:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_152:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_153:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_154:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_155:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_156:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_157:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_158:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_159:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_160:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_161:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_162:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_163:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_164:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_165:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_166:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_167:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_168:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_169:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_170:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_171:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_172:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_173:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_174:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_175:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_176:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_177:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_178:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_179:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_180:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_181:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_182:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_183:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_184:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_185:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_186:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_187:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_188:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_189:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_190:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_191:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_192:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_193:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_194:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_195:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_196:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_197:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_198:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_199:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_200:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_201:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_202:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_203:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_204:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_205:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_206:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_207:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_208:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_209:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_210:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_211:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_212:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_213:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_214:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_215:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_216:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_217:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_218:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_219:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_220:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_221:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_222:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_223:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_224:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_225:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_226:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_227:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_228:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_229:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_230:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_231:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_232:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_233:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_234:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_235:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_236:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_237:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_238:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_239:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_240:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_241:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_242:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_243:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_244:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_245:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_246:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_247:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_248:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_249:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_250:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_251:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_252:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_253:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_254:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_255:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_256:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_257:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_258:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_259:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_260:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_261:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_262:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_263:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_264:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_265:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_266:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_267:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_268:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_269:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_270:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_271:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_272:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_273:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_274:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_275:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_276:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_277:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_278:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_279:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_280:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_281:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_282:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_283:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_284:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_285:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_286:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_287:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_288:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_289:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_290:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_291:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_292:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_293:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_294:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_295:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_296:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_297:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_298:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_299:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_300:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_301:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_302:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_303:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_304:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_305:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_306:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_307:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_308:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_309:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_310:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_311:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_312:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_313:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_314:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_315:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_316:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_317:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_318:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_319:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_320:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_321:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_322:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_323:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_324:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_325:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_326:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_327:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_328:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_329:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_330:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_331:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_332:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_333:
+    distribution: uniform
+    min: -1
+    max: 1
+
+  x_334:
+    distribution: uniform
+    min: -1
+    max: 1
+
+
+command:
+  - python
+  - ${program}
+  - ${args}
+

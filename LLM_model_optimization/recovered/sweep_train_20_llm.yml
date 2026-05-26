@@ -1,0 +1,67 @@
+program: /data/VLM/Test_VLMs_FruVer/LLM_model_optimization/SPSA_method/train_mlp_20.py
+method: bayes
+entity: josue-moreno-espol
+project: LLM_model_optimization_sonar_SPSA
+
+metric:
+  name: val_acc
+  goal: maximize
+
+parameters:
+
+  l_1:
+    distribution: normal
+    mu: 0
+    sigma: 1
+
+  l_2:
+    distribution: normal
+    mu: 0
+    sigma: 1
+
+  l_3:
+    distribution: normal
+    mu: 0
+    sigma: 1
+
+  l_4:
+    distribution: normal
+    mu: 0
+    sigma: 1
+
+  l_5:
+    distribution: normal
+    mu: 0
+    sigma: 1
+
+  l_6:
+    distribution: normal
+    mu: 0
+    sigma: 1
+
+  l_7:
+    distribution: normal
+    mu: 0
+    sigma: 1
+
+  l_8:
+    distribution: normal
+    mu: 0
+    sigma: 1
+
+  l_9:
+    distribution: normal
+    mu: 0
+    sigma: 1
+
+  l_10:
+    distribution: normal
+    mu: 0
+    sigma: 1
+
+
+command:
+  - python
+  - ${program}
+  - ${args}
+
